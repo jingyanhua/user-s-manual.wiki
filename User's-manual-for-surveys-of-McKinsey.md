@@ -1,16 +1,16 @@
 ## **Table of Contents**
-### General Information
-### How to Use
-#### Optimize Helpdesk Survey
+### 1. General Information
+### 2. How to Use
+#### 2.1 Optimize Helpdesk Survey
 * Descrption
 * Workflow for Optimize Helpdesk Survey
-#### Optimize ipass Survey
+#### 2.2 Optimize ipass Survey
 * Descrption
 * Workflow for Optimize ipass Survey
-#### Optimize purchasing Survey
+#### 2.3 Optimize purchasing Survey
 * Descrption
 * Workflow for Optimize purchasing Survey
-#### Optimize uber Survey
+#### 2.4 Optimize uber Survey
 * Descrption
 * Workflow for Optimize uber Survey
 
