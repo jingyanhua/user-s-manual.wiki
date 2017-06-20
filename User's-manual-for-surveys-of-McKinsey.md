@@ -1,4 +1,4 @@
-## Table of Contents
+## **Table of Contents**
 ### General Information
 ### How to Use
 #### Optimize Helpdesk Survey
