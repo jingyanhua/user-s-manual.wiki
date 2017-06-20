@@ -1,6 +1,6 @@
 <h1>Table of Contents</h1>
-<h2>General Information</h2>
-<h2>How to Use</h2>
+### General Information
+### How to Use
 #### Optimize Helpdesk Survey
 * Descrption
 * Workflow for Optimize Helpdesk Survey
