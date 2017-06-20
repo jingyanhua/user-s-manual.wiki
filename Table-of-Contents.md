@@ -1,5 +1,5 @@
 ## **Table of Contents**
-### 1. General Information
+### 1. [General Information](https://github.com/jingyanhua/user-s-manual/wiki/General-information)
 ### 2. How to Use
 #### 2.1 Optimize Helpdesk Survey
 * Descrption
