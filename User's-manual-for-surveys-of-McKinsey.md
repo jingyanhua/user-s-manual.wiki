@@ -1,9 +1,7 @@
-<!DOCTYPE html>  
-<html lang="en">  
-<body> 
+
 
 ## **Table of Contents**
->### <a href="#div1"> 1. General Information</a> 
+<a href="#div1"> 1. General Information</a> 
 >### 2. How to Use
 >#### 2.1 Optimize Helpdesk Survey
 >* Descrption
