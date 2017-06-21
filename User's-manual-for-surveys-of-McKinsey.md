@@ -35,6 +35,10 @@ When the survey is submitted successfully, a page with 'Thank You' will opens.
 
 ![submit](C:\Users\jing.yanhua\Desktop\2.1.2.3.png) 
 
+If user select one statr from 5 star scale in email for a submitted survey, a page with 'Thank You' will opens, the message is 'You have already completed your survey'.
+
+![completed](C:\Users\jing.yanhua\Desktop\2.1.2.4.png)
+
 ### 2.2 Optimize ipass Survey
 #### 2.2.1 Descrption
 An email for ipass survey will be sent to user. Then user could rate his ipass experience by selecting a star from the 5 star rating scale in email. Upon selecting, user will be pushed to a screen that asks to select one or more of the 4 categories to focus user's feedback (Availability of Service, Connectivity, Speed and Other). Additionally, the user will have the options of filling out a free text comment field or checking a box that requests to be contacted directly.
@@ -51,6 +55,10 @@ After user select a star in 5 star scale, user will be pushed to a screen that a
 When the survey is submitted successfully, a page with 'Thank You' will opens.
 
 ![submit2](C:\Users\jing.yanhua\Desktop\2.2.2.3.png)  
+
+If user select one statr from 5 star scale in email for a submitted survey, a page with 'Thank You' will opens, the message is 'You have already completed your survey'.
+
+![completed2](C:\Users\jing.yanhua\Desktop\2.2.2.4.png)
 
 ### 2.3 Optimize purchasing Survey
 #### 2.3.1 Descrption
@@ -69,6 +77,10 @@ When the survey is submitted successfully, a page with 'Thank You' will opens.
 
 ![submit3](C:\Users\jing.yanhua\Desktop\2.3.2.3.png)  
 
+If user select one statr from 5 star scale in email for a submitted survey, a page with 'Thank You' will opens, the message is 'You have already completed your survey'.
+
+![completed3](C:\Users\jing.yanhua\Desktop\2.3.2.4.png)
+
 ### 2.4 Optimize Uber Survey
 #### 2.4.1 Descrption
 An email for Uber survey will be sent to user. Then user could rate his Uber experience by selecting a star from the 5 star rating scale in email. Upon selecting, user will be pushed to a screen that asks to select one or more of the 5 categories to focus user's feedback (App Experience, E.T.A, Driver Professionalism, Safety and Vehicle Condition). Additionally, the user will have the options of filling out a free text comment field or checking a box that requests to be contacted directly.
@@ -85,5 +97,9 @@ After user select a star in 5 star scale, user will be pushed to a screen that a
 When the survey is submitted successfully, a page with 'Thank You' will opens.
 
 ![submit4](C:\Users\jing.yanhua\Desktop\2.4.2.3.png)  
+
+If user select one statr from 5 star scale in email for a submitted survey, a page with 'Thank You' will opens, the message is 'You have already completed your survey'.
+
+![completed4](C:\Users\jing.yanhua\Desktop\2.4.2.4.png)
 
  
