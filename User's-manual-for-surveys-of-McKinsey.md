@@ -20,9 +20,10 @@ A simplified and friendly survey will be sent through email to users. Users will
 <h2 id='2'>2. How to Use</h2>
 <h3 id='2.1'>2.1 Optimize Helpdesk Survey</h3>
 <h4 id='2.1.1'>2.1.1 Descrption</h4>
-Rate user's Helpdesk experience by selecting a star from the 5 star rating scale in email. Upon selecting, user will be pushed to a screen that asks to select one of the 4 categories to focus user's feedback (User Experience, Expertise, Response Time and Communication). Additionally, the user will have the options of filling out a free text comment field or checking a box that requests to be contacted directly.
+An email for Helpdesk survey will be sent to user. Then user could rate his Helpdesk experience by selecting a star from the 5 star rating scale in email. Upon selecting, user will be pushed to a screen that asks to select one of the 4 categories to focus user's feedback (User Experience, Expertise, Response Time and Communication). Additionally, the user will have the options of filling out a free text comment field or checking a box that requests to be contacted directly.
 <h4 id='2.1.1'>2.1.1 Workflow for Optimize Helpdesk Survey</h4>
- 
+Folloing image is the email for Helpdesk survey. User could get the details of Helpdesk and rate his Helpdesk experience by selecting a star from the 5 star rating scale. Additionally, user could click the 'Wish to be contacted?' button to send a request for contacted directly.
+![email](C:\Users\jing.yanhua\Desktop)
   
 
 
