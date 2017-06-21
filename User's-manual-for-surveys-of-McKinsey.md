@@ -1,5 +1,5 @@
-<h1>Table of Contents</h1>
-*[General Information](#1) 
+## Table of Contents
+### *[General Information](#1) 
  2. How to Use
 2.1 Optimize Helpdesk Survey
 * Descrption
