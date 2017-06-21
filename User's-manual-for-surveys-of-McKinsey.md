@@ -14,15 +14,15 @@
 * [2.4.1 Descrption](https://github.com/jingyanhua/user-s-manual/wiki/User's-manual-for-surveys-of-McKinsey#241-descrption)
 * [2.4.2 Workflow for Optimize Uber Survey](https://github.com/jingyanhua/user-s-manual/wiki/User's-manual-for-surveys-of-McKinsey#242-workflow-for-optimize-uber-survey)
 
-<h2 id="1">1. General Information</h2>
+## 1. General Information
 A simplified and friendly survey will be sent through email to users. Users will rate experience by selecting a star from the 5 star rating scale. Upon selecting, users will be pushed to a screen that asks for users to select categories to focus feedback. Additionally, the users will have the options of filling out a free text comment field or checking a box that requests to be contacted directly.
 
-<h2 id='2'>2. How to Use</h2>
-<h3 id='2.1'>2.1 Optimize Helpdesk Survey</h3>
-<h4 id='2.1.1'>2.1.1 Descrption</h4>
+## 2. How to Use
+### 2.1 Optimize Helpdesk Survey
+#### 2.1.1 Descrption
 An email for Helpdesk survey will be sent to user. Then user could rate his Helpdesk experience by selecting a star from the 5 star rating scale in email. Upon selecting, user will be pushed to a screen that asks to select one or more of the 4 categories to focus user's feedback (User Experience, Expertise, Response Time and Communication). Additionally, the user will have the options of filling out a free text comment field or checking a box that requests to be contacted directly.
 
-<h4 id='2.1.2'>2.1.2 Workflow for Optimize Helpdesk Survey</h4>
+#### 2.1.2 Workflow for Optimize Helpdesk Survey
 Folloing image is the email for Helpdesk survey. User could get the details of Helpdesk and rate his Helpdesk experience by selecting a star from the 5 star rating scale. Additionally, user could click the 'Wish to be contacted?' button to send a request for directly contact.
 
 ![email](http://pan.baidu.com/disk/home?fr=ibaidu&errno=0&errmsg=Auth%20Login%20Sucess&&bduss=&ssnerror=0#list/vmode=list&path=%2Fimage)
@@ -35,11 +35,11 @@ When the survey is submitted successfully, a page with 'Thank You' will opens.
 
 ![submit](C:\Users\jing.yanhua\Desktop\2.1.2.3.png) 
 
-<h3 id='2.2'>2.2 Optimize ipass Survey</h3>
-<h4 id='2.2.1'>2.2.1 Descrption</h4>
+### 2.2 Optimize ipass Survey
+#### 2.2.1 Descrption
 An email for ipass survey will be sent to user. Then user could rate his ipass experience by selecting a star from the 5 star rating scale in email. Upon selecting, user will be pushed to a screen that asks to select one or more of the 4 categories to focus user's feedback (Availability of Service, Connectivity, Speed and Other). Additionally, the user will have the options of filling out a free text comment field or checking a box that requests to be contacted directly.
 
-<h4 id='2.2.2'>2.2.2 Workflow for Optimize ipass Survey</h4>
+#### 2.2.2 Workflow for Optimize ipass Survey
 Folloing image is the email for ipass survey. User could get the details of ipass and rate his ipass experience by selecting a star from the 5 star rating scale. Additionally, user could click the 'Wish to be contacted?' button to send a request for directly contact.
 
 ![email2](C:\Users\jing.yanhua\Desktop\2.2.2.1.png)
@@ -52,11 +52,11 @@ When the survey is submitted successfully, a page with 'Thank You' will opens.
 
 ![submit2](C:\Users\jing.yanhua\Desktop\2.2.2.3.png)  
 
-<h3 id='2.3'>2.3 Optimize purchasing Survey</h3>
-<h4 id='2.3.1'>2.3.1 Descrption</h4>
+### 2.3 Optimize purchasing Survey
+#### 2.3.1 Descrption
 An email for purchasing survey will be sent to user. Then user could rate his purchasing experience by selecting a star from the 5 star rating scale in email. Upon selecting, user will be pushed to a screen that asks to select one or more of the 4 categories to focus user's feedback (User Experience, Expertise, Response Time and Communication). Additionally, the user will have the options of filling out a free text comment field or checking a box that requests to be contacted directly.
 
-<h4 id='2.3.2'>2.3.2 Workflow for Optimize purchasing Survey</h4>
+#### 2.3.2 Workflow for Optimize purchasing Survey
 Folloing image is the email for purchasing survey. User could get the details of purchasing and rate his purchasing experience by selecting a star from the 5 star rating scale. Additionally, user could click the 'Wish to be contacted?' button to send a request for directly contact.
 
 ![email3](C:\Users\jing.yanhua\Desktop\2.3.2.1.png)
@@ -69,11 +69,11 @@ When the survey is submitted successfully, a page with 'Thank You' will opens.
 
 ![submit3](C:\Users\jing.yanhua\Desktop\2.3.2.3.png)  
 
-<h3 id='2.4'> 2.4 Optimize Uber Survey</h3>
-<h4 id='2.4.1'>2.4.1 Descrption</h4>
+### 2.4 Optimize Uber Survey
+#### 2.4.1 Descrption
 An email for Uber survey will be sent to user. Then user could rate his Uber experience by selecting a star from the 5 star rating scale in email. Upon selecting, user will be pushed to a screen that asks to select one or more of the 5 categories to focus user's feedback (App Experience, E.T.A, Driver Professionalism, Safety and Vehicle Condition). Additionally, the user will have the options of filling out a free text comment field or checking a box that requests to be contacted directly.
 
-<h4 id='2.4.2'>2.4.2 Workflow for Optimize Uber Survey</h4>
+#### 2.4.2 Workflow for Optimize Uber Survey
 Folloing image is the email for Uber survey. User could get the details of Uber and rate his Uber experience by selecting a star from the 5 star rating scale. Additionally, user could click the 'Wish to be contacted?' button to send a request for directly contact.
 
 ![email4](C:\Users\jing.yanhua\Desktop\2.4.2.1.png)
