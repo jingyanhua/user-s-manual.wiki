@@ -2,7 +2,7 @@
 ### [1. General Information](https://github.com/jingyanhua/user-s-manual/wiki/User's-manual-for-surveys-of-McKinsey#1-general-information-1) 
 ### [2. How to Use](https://github.com/jingyanhua/user-s-manual/wiki/User's-manual-for-surveys-of-McKinsey#2-how-to-use-1)
 #### [2.1 Optimize Helpdesk Survey](https://github.com/jingyanhua/user-s-manual/wiki/User's-manual-for-surveys-of-McKinsey#21-optimize-helpdesk-survey-1)
-* [2.1.1 Descrption](#2.1.1)
+* [2.1.1 Descrption](https://github.com/jingyanhua/user-s-manual/wiki/User's-manual-for-surveys-of-McKinsey#211-descrption)
 * [2.1.1 Workflow for Optimize Helpdesk Survey](#2.1.2)
 #### [2.2 Optimize ipass Survey](#2.2)
 * [2.2.1 Descrption](#2.2.1)
