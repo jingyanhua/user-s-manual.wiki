@@ -42,15 +42,15 @@ An email for ipass survey will be sent to user. Then user could rate his ipass e
 <h4 id='2.2.2'>2.2.2 Workflow for Optimize ipass Survey</h4>
 Folloing image is the email for ipass survey. User could get the details of ipass and rate his ipass experience by selecting a star from the 5 star rating scale. Additionally, user could click the 'Wish to be contacted?' button to send a request for directly contact.
 
-![email](C:\Users\jing.yanhua\Desktop\2.1.2.1.png)
+![email2](C:\Users\jing.yanhua\Desktop\2.2.2.1.png)
 
 After user select a star in 5 star scale, user will be pushed to a screen that asks to select one or more of the 4 categories to focus user's feedback (Availability of Service, Connectivity, Speed and Other). User also could filling out a free text comment or checking the 'Wish to be contacted?' checkbox to be contacted directly. Click the Submit button to send the feedback.
 
-![submit](C:\Users\jing.yanhua\Desktop\2.1.2.2.png)
+![submit2](C:\Users\jing.yanhua\Desktop\2.2.2.2.png)
 
 When the survey is submitted successfully, a page with 'Thank You' will opens.
 
-![submit](C:\Users\jing.yanhua\Desktop\2.1.2.3.png)  
+![submit2](C:\Users\jing.yanhua\Desktop\2.2.2.3.png)  
 
 <h3 id='2.3'>2.3 Optimize purchasing Survey</h3>
 <h4 id='2.3.1'>2.3.1 Descrption</h4>
@@ -59,15 +59,15 @@ An email for purchasing survey will be sent to user. Then user could rate his pu
 <h4 id='2.3.2'>2.3.2 Workflow for Optimize purchasing Survey</h4>
 Folloing image is the email for purchasing survey. User could get the details of purchasing and rate his purchasing experience by selecting a star from the 5 star rating scale. Additionally, user could click the 'Wish to be contacted?' button to send a request for directly contact.
 
-![email](C:\Users\jing.yanhua\Desktop\2.1.2.1.png)
+![email3](C:\Users\jing.yanhua\Desktop\2.3.2.1.png)
 
 After user select a star in 5 star scale, user will be pushed to a screen that asks to select one or more of the 4 categories to focus user's feedback (User Experience, Expertise, Response Time and Communication). User also could filling out a free text comment or checking the 'Wish to be contacted?' checkbox to be contacted directly. Click the Submit button to send the feedback.
 
-![submit](C:\Users\jing.yanhua\Desktop\2.1.2.2.png)
+![submit3](C:\Users\jing.yanhua\Desktop\2.3.2.2.png)
 
 When the survey is submitted successfully, a page with 'Thank You' will opens.
 
-![submit](C:\Users\jing.yanhua\Desktop\2.1.2.3.png)  
+![submit3](C:\Users\jing.yanhua\Desktop\2.3.2.3.png)  
 
 <h3 id='2.4'> 2.4 Optimize Uber Survey</h3>
 <h4 id='2.4.1'>2.4.1 Descrption</h4>
@@ -76,14 +76,14 @@ An email for Uber survey will be sent to user. Then user could rate his Uber exp
 <h4 id='2.4.2'>2.4.2 Workflow for Optimize Uber Survey</h4>
 Folloing image is the email for Uber survey. User could get the details of Uber and rate his Uber experience by selecting a star from the 5 star rating scale. Additionally, user could click the 'Wish to be contacted?' button to send a request for directly contact.
 
-![email](C:\Users\jing.yanhua\Desktop\2.1.2.1.png)
+![email4](C:\Users\jing.yanhua\Desktop\2.4.2.1.png)
 
 After user select a star in 5 star scale, user will be pushed to a screen that asks to select one or more of the 5 categories to focus user's feedback (App Experience, E.T.A, Driver Professionalism, Safety and Vehicle Condition). User also could filling out a free text comment or checking the 'Wish to be contacted?' checkbox to be contacted directly. Click the Submit button to send the feedback.
 
-![submit](C:\Users\jing.yanhua\Desktop\2.1.2.2.png)
+![submit4](C:\Users\jing.yanhua\Desktop\2.4.2.2.png)
 
 When the survey is submitted successfully, a page with 'Thank You' will opens.
 
-![submit](C:\Users\jing.yanhua\Desktop\2.1.2.3.png)  
+![submit4](C:\Users\jing.yanhua\Desktop\2.4.2.3.png)  
 
  
