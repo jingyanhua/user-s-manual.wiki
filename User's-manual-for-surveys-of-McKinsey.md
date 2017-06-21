@@ -2,11 +2,11 @@
 ### [1. General Information](#1) 
 ### [2. How to Use](#2)
 #### [2.1 Optimize Helpdesk Survey](#2.1)
-*[2.1.1 Descrption](#2.1.1)
-*[2.1.1 Workflow for Optimize Helpdesk Survey](#2.1.2)
+* [2.1.1 Descrption](#2.1.1)
+* [2.1.1 Workflow for Optimize Helpdesk Survey](#2.1.2)
 #### [2.2 Optimize ipass Survey](#2.2)
-*[2.2.1 Descrption](#2.2.1)
-*[2.2.2 Workflow for Optimize ipass Survey](#2.2.2)
+* [2.2.1 Descrption](#2.2.1)
+* [2.2.2 Workflow for Optimize ipass Survey](#2.2.2)
 #### [2.3 Optimize purchasing Survey](#2.3)
 * [2.3.1 Descrption](#2.3.1)
 * [2.3.2 Workflow for Optimize purchasing Survey](#2.3.2)
@@ -14,7 +14,7 @@
 * [2.4.1 Descrption](#2.4.1)
 * [2.4.2 Workflow for Optimize uber Survey](#2.4.2)
 
-<id="1">General Information</h2>
+## General Information
 A simplified and friendly survey will be sent through email to users. Users will rate experience by selecting a star from the 5 star rating scale. Upon selecting, users will be pushed to a screen that asks for users to select categories to focus feedback. Additionally, the users will have the options of filling out a free text comment field or checking a box that requests to be contacted directly.
  
 
