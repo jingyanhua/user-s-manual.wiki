@@ -25,7 +25,7 @@ An email for Helpdesk survey will be sent to user. Then user could rate his Help
 <h4 id='2.1.2'>2.1.2 Workflow for Optimize Helpdesk Survey</h4>
 Folloing image is the email for Helpdesk survey. User could get the details of Helpdesk and rate his Helpdesk experience by selecting a star from the 5 star rating scale. Additionally, user could click the 'Wish to be contacted?' button to send a request for directly contact.
 
-![email](C:\Users\jing.yanhua\Desktop\2.1.2.1.png)
+![email](http://pan.baidu.com/disk/home?fr=ibaidu&errno=0&errmsg=Auth%20Login%20Sucess&&bduss=&ssnerror=0#list/vmode=list&path=%2Fimage)
 
 After user select a star in 5 star scale, user will be pushed to a screen that asks to select one or more of the 4 categories to focus user's feedback (User Experience, Expertise, Response Time and Communication). User also could filling out a free text comment or checking the 'Wish to be contacted?' checkbox to be contacted directly. Click the Submit button to send the feedback.
 
