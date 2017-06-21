@@ -14,12 +14,12 @@
 * [2.4.1 Descrption](#2.4.1)
 * [2.4.2 Workflow for Optimize uber Survey](#2.4.2)
 
-<h2 id="1">1. General Information</h2>
+<h2 id='1'>1. General Information</h2>
 A simplified and friendly survey will be sent through email to users. Users will rate experience by selecting a star from the 5 star rating scale. Upon selecting, users will be pushed to a screen that asks for users to select categories to focus feedback. Additionally, the users will have the options of filling out a free text comment field or checking a box that requests to be contacted directly.
 
-<h2 id="2">2. How to Use</h2>
-<h3 id="2.1">2.1 Optimize Helpdesk Survey</h3>
-<h4 id="2.1.1">2.1.1 Descrption</h4>
+<h2 id='2'>2. How to Use</h2>
+<h3 id='2.1'>2.1 Optimize Helpdesk Survey</h3>
+<h4 id='2.1.1'>2.1.1 Descrption</h4>
  
 
  
