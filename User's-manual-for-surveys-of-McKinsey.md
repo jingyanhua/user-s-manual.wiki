@@ -1,6 +1,6 @@
 ## Revision Sheet
 | Release No.   | Date       | Description                      |
-| ------------- | ---------- | -------------------------------- |
+| :------------ | :--------- | :------------------------------- |
 | Rev 1.0       | 2017-06-22 | original version of user's manual|
 
 ## Table of Contents
