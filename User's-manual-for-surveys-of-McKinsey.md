@@ -1,7 +1,7 @@
 ## Revision Sheet
-| Release No.   | Date       | Description      |
-| ------------- |:----------:| ----------------:|
-| vision 1.0    | 2017-06-22 | original version |
+| Release No.   | Date       | Description                      |
+| ------------- |:----------:| --------------------------------:|
+| Rev 1.0       | 2017-06-22 | original version of user's manual|
 
 ## Table of Contents
 ### [1. General Information](https://github.com/jingyanhua/user-s-manual/wiki/User's-manual-for-surveys-of-McKinsey#1-general-information-1) 
