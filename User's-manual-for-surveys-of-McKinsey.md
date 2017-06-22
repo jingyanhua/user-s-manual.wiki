@@ -1,7 +1,7 @@
 ## Revision Sheet
 | Release No.   | Date       | Description                      |
 | :------------ | :--------- | :------------------------------- |
-| Rev 1.0       | 2017-06-22 | Initial version of user's manual|
+| Rev 1.0       | 2017-06-22 | Initial version of user's manual |
 
 ## Table of Contents
 ### [1. General Information](https://github.com/jingyanhua/user-s-manual/wiki/User's-manual-for-surveys-of-McKinsey#1-general-information-1) 
@@ -20,7 +20,7 @@
 * [2.4.2 Workflow for Optimize Uber Survey](https://github.com/jingyanhua/user-s-manual/wiki/User's-manual-for-surveys-of-McKinsey#242-workflow-for-optimize-uber-survey)
 
 ## 1. General Information
-A simplified and friendly survey will be sent through email to users. Users will rate experience by selecting a star from the 5 star rating scale. Upon selecting, users will be pushed to a screen that asks for users to select categories to focus feedback. Additionally, the users will have the options of filling out a free text comment field or checking a box that requests to be contacted directly.
+A simplified and friendly survey will be sent through email to users. User could rate his experience by selecting a star from the 5 star rating scale. Upon selecting, user will be pushed to a screen that asks user to select categories to focus feedback. Additionally, the user have the options of filling out a free text comment field or checking a box that requests to be contacted directly.
 
 ## 2. How to Use
 ### 2.1 Optimize Helpdesk Survey
@@ -32,7 +32,7 @@ Folloing image is the email for Helpdesk survey. User could get the details of H
 
 ![email](https://github.com/jingyanhua/user-s-manual/blob/master/2.1.2.1.png)
 
-After user select a star in 5 star scale, user will be pushed to a screen that asks to select one or more of the 4 categories to focus user's feedback (User Experience, Expertise, Response Time and Communication). User also could filling out a free text comment or checking the 'Wish to be contacted?' checkbox to be contacted directly. Click the Submit button to send the feedback.
+Upon selecting a star in 5 star scale, user will be pushed to a screen that asks to select one or more of the 4 categories (User Experience, Expertise, Response Time and Communication) to focus user's feedback. User also could filling out a free text comment or checking the 'Wish to be contacted?' checkbox to be contacted directly. Then click the Submit button to send the feedback.
 
 ![submit](https://github.com/jingyanhua/user-s-manual/blob/master/2.1.2.2.png)
 
@@ -53,7 +53,7 @@ Folloing image is the email for ipass survey. User could get the details of ipas
 
 ![email2](https://github.com/jingyanhua/user-s-manual/blob/master/2.2.2.1.png)
 
-After user select a star in 5 star scale, user will be pushed to a screen that asks to select one or more of the 4 categories to focus user's feedback (Availability of Service, Connectivity, Speed and Other). User also could filling out a free text comment or checking the 'Wish to be contacted?' checkbox to be contacted directly. Click the Submit button to send the feedback.
+Upon selecting a star in 5 star scale, user will be pushed to a screen that asks to select one or more of the 4 categories (Availability of Service, Connectivity, Speed and Other) to focus user's feedback. User also could filling out a free text comment or checking the 'Wish to be contacted?' checkbox to be contacted directly. Then click the Submit button to send the feedback.
 
 ![submit2](https://github.com/jingyanhua/user-s-manual/blob/master/2.2.2.2.png)
 
@@ -74,7 +74,7 @@ Folloing image is the email for purchasing survey. User could get the details of
 
 ![email3](https://github.com/jingyanhua/user-s-manual/blob/master/2.3.2.1.png)
 
-After user select a star in 5 star scale, user will be pushed to a screen that asks to select one or more of the 4 categories to focus user's feedback (User Experience, Expertise, Response Time and Communication). User also could filling out a free text comment or checking the 'Wish to be contacted?' checkbox to be contacted directly. Click the Submit button to send the feedback.
+Upon selecting a star in 5 star scale, user will be pushed to a screen that asks to select one or more of the 4 categories (User Experience, Expertise, Response Time and Communication) to focus user's feedback. User also could filling out a free text comment or checking the 'Wish to be contacted?' checkbox to be contacted directly. Then click the Submit button to send the feedback.
 
 ![submit3](https://github.com/jingyanhua/user-s-manual/blob/master/2.3.2.2.png)
 
@@ -95,7 +95,7 @@ Folloing image is the email for Uber survey. User could get the details of Uber 
 
 ![email4](https://github.com/jingyanhua/user-s-manual/blob/master/2.4.2.1.png)
 
-After user select a star in 5 star scale, user will be pushed to a screen that asks to select one or more of the 5 categories to focus user's feedback (App Experience, E.T.A, Driver Professionalism, Safety and Vehicle Condition). User also could filling out a free text comment or checking the 'Wish to be contacted?' checkbox to be contacted directly. Click the Submit button to send the feedback.
+Upon selecting a star in 5 star scale, user will be pushed to a screen that asks to select one or more of the 5 categories (App Experience, E.T.A, Driver Professionalism, Safety and Vehicle Condition) to focus user's feedback. User also could filling out a free text comment or checking the 'Wish to be contacted?' checkbox to be contacted directly. Then click the Submit button to send the feedback.
 
 ![submit4](https://github.com/jingyanhua/user-s-manual/blob/master/2.4.2.2.png)
 
