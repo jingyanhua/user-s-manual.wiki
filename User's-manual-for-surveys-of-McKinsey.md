@@ -15,7 +15,7 @@
 #### [2.3 Optimize purchasing Survey](https://github.com/jingyanhua/user-s-manual/wiki/User's-manual-for-surveys-of-McKinsey#23-optimize-purchasing-survey-1)
 * [2.3.1 Descrption](https://github.com/jingyanhua/user-s-manual/wiki/User's-manual-for-surveys-of-McKinsey#231-descrption)
 * [2.3.2 Workflow for Optimize purchasing Survey](https://github.com/jingyanhua/user-s-manual/wiki/User's-manual-for-surveys-of-McKinsey#232-workflow-for-optimize-purchasing-survey)
-#### [2.4 Optimize Uber Survey](https://github.com/jingyanhua/user-s-manual/wiki/User's-manual-for-surveys-of-McKinsey#-24-optimize-uber-survey)
+#### [2.4 Optimize Uber Survey](https://github.com/jingyanhua/user-s-manual/wiki/User's-manual-for-surveys-of-McKinsey#24-optimize-uber-survey-1)
 * [2.4.1 Descrption](https://github.com/jingyanhua/user-s-manual/wiki/User's-manual-for-surveys-of-McKinsey#241-descrption)
 * [2.4.2 Workflow for Optimize Uber Survey](https://github.com/jingyanhua/user-s-manual/wiki/User's-manual-for-surveys-of-McKinsey#242-workflow-for-optimize-uber-survey)
 
