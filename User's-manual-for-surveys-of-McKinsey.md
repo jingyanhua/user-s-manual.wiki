@@ -1,5 +1,5 @@
 ## Revision Sheet
-<table><tr><td bgcolor=#7FFFD4>| Release No.   | Date       | Description                      |</td></tr></table>
+| Release No.   | Date       | Description                      |
 | :------------ | :--------- | :------------------------------- |
 | Rev 1.0       | 2017-06-22 | original version of user's manual|
 
