@@ -111,4 +111,24 @@ If user select one statr from 5 star scale in email for a submitted survey, a pa
 
 ![completed4](https://github.com/jingyanhua/user-s-manual/blob/master/2.4.2.4.png)
 
+### 2.5 Global Travel Services
+#### 2.5.1 Descrption
+An email for Global Travel Services survey will be sent to user. Then user could rate his travel experience by selecting a star from the 5 star rating scale in email. Upon selecting, user will be pushed to a screen that asks to select one or more of the 6 categories to focus user's feedback (Response Time, Options Offered, Courteous, Vendor Experience, Issue Resolved, Accuracy). Additionally, the user will have the options of filling out a free text comment field or checking a box that requests to be contacted directly.
+
+#### 2.5.2 Workflow for Global Travel Services
+Folloing image is the email for Global Travel Services survey. User could get the details of travel and rate his travel experience by selecting a star from the 5 star rating scale. Additionally, user could click the 'Wish to be contacted?' button to send a request for directly contact.
+
+![email5](https://github.com/jingyanhua/user-s-manual/blob/master/2.5.2.1.png)
+
+Upon selecting a star in 5 star scale, user will be pushed to a screen that asks to select one or more of the 6 categories (Response Time, Options Offered, Courteous, Vendor Experience, Issue Resolved, Accuracy) to focus user's feedback. User also could filling out a free text comment or checking the 'Wish to be contacted?' checkbox to be contacted directly. Then click the Submit button to send the feedback.
+
+![submit5](https://github.com/jingyanhua/user-s-manual/blob/master/2.5.2.2.png)
+
+When the survey is submitted successfully, a page with 'Thank You' will opens.
+
+![submit5](https://github.com/jingyanhua/user-s-manual/blob/master/2.5.2.3.png)  
+
+If user select one statr from 5 star scale in email for a submitted survey, a page with 'Thank You' will opens, the message is 'You have already completed your survey'.
+
+![completed5](https://github.com/jingyanhua/user-s-manual/blob/master/2.5.2.4.png)
  
