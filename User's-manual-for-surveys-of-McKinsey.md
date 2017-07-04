@@ -19,6 +19,9 @@
 #### [2.4 Optimize Uber Survey](https://github.com/jingyanhua/user-s-manual/wiki/User's-manual-for-surveys-of-McKinsey#24-optimize-uber-survey-1)
 * [2.4.1 Descrption](https://github.com/jingyanhua/user-s-manual/wiki/User's-manual-for-surveys-of-McKinsey#241-descrption)
 * [2.4.2 Workflow for Optimize Uber Survey](https://github.com/jingyanhua/user-s-manual/wiki/User's-manual-for-surveys-of-McKinsey#242-workflow-for-optimize-uber-survey)
+#### [2.5 Global Travel Services]
+* [2.5.1 Descrption]
+* [2.5.2 Workflow for Global Travel Services]
 
 ## 1. General Information
 A simplified and friendly survey will be sent through email to users. User could rate his experience by selecting a star from the 5 star rating scale. Upon selecting, user will be pushed to a screen that asks user to select categories to focus feedback. Additionally, the user have the options of filling out a free text comment field or checking a box that requests to be contacted directly.
