@@ -23,9 +23,9 @@
 #### [2.5 Global Travel Services](https://github.com/jingyanhua/user-s-manual/wiki/User's-manual-for-surveys-of-McKinsey#25-global-travel-services-1)
 * [2.5.1 Descrption](https://github.com/jingyanhua/user-s-manual/wiki/User's-manual-for-surveys-of-McKinsey#251-descrption)
 * [2.5.2 Workflow for Global Travel Services](https://github.com/jingyanhua/user-s-manual/wiki/User's-manual-for-surveys-of-McKinsey#252-workflow-for-global-travel-services)
-#### [2.6 Optimize Lyft Survey]
-* [2.6.1 Descrption]
-* [2.6.2 Workflow for Optimize Lyft Survey]
+#### [2.6 Optimize Lyft Survey](https://github.com/jingyanhua/user-s-manual/wiki/User's-manual-for-surveys-of-McKinsey#26-optimize-lyft-survey-1)
+* [2.6.1 Descrption](https://github.com/jingyanhua/user-s-manual/wiki/User's-manual-for-surveys-of-McKinsey#261-descrption)
+* [2.6.2 Workflow for Optimize Lyft Survey](https://github.com/jingyanhua/user-s-manual/wiki/User's-manual-for-surveys-of-McKinsey#262-workflow-for-optimize-lyft-survey)
 
 ## 1. General Information
 A simplified and friendly survey will be sent through email to users. User could rate his experience by selecting a star from the 5 star rating scale. Upon selecting, user will be pushed to a screen that asks user to select categories to focus feedback. Additionally, the user have the options of filling out a free text comment field or checking a box that requests to be contacted directly.
