@@ -135,4 +135,27 @@ When the survey is submitted successfully, a page with 'Thank You' will opens.
 If user select one statr from 5 star scale in email for a submitted survey, a page with 'Thank You' will opens, the message is 'You have already completed your survey'.
 
 ![completed5](https://github.com/jingyanhua/user-s-manual/blob/master/2.5.2.4.png)
+
+### 2.6 Optimize Lyft Survey
+#### 2.6.1 Descrption
+An email for Lyft survey will be sent to user. Then user could rate his Lyft experience by selecting a star from the 5 star rating scale in email. Upon selecting, user will be pushed to a screen that asks to select one or more of the 5 categories to focus user's feedback (App Experience, E.T.A, Driver Professionalism, Safety and Vehicle Condition). Additionally, the user will have the options of filling out a free text comment field or checking a box that requests to be contacted directly.
+
+#### 2.6.2 Workflow for Optimize Lyft Survey
+Folloing image is the email for Lyft survey. User could get the details of Lyft and rate his Lyft experience by selecting a star from the 5 star rating scale. Additionally, user could click the 'Wish to be contacted?' button to send a request for directly contact.
+
+![email6](https://github.com/jingyanhua/user-s-manual/blob/master/2.6.2.1.png)
+
+Upon selecting a star in 5 star scale, user will be pushed to a screen that asks to select one or more of the 5 categories (App Experience, E.T.A, Driver Professionalism, Safety and Vehicle Condition) to focus user's feedback. User also could filling out a free text comment or checking the 'Wish to be contacted?' checkbox to be contacted directly. Then click the Submit button to send the feedback.
+
+![submit6](https://github.com/jingyanhua/user-s-manual/blob/master/2.6.2.2.png)
+
+When the survey is submitted successfully, a page with 'Thank You' will opens.
+
+![submit6](https://github.com/jingyanhua/user-s-manual/blob/master/2.6.2.3.png)  
+
+If user select one statr from 5 star scale in email for a submitted survey, a page with 'Thank You' will opens, the message is 'You have already completed your survey'.
+
+![completed6](https://github.com/jingyanhua/user-s-manual/blob/master/2.6.2.4.png)
+
+
  
