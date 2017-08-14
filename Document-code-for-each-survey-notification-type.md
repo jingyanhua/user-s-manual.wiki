@@ -27,19 +27,19 @@ Following are the steps to trigger Optimize Helpdesk Survey:
 
 Step 1. Login to Metridea, select Issue Tracker option in dropdown list to open Metridea Issue Tracker page. Then click the Tracker Partitions hyperlink. Click New button to open the Issue Tracker Partitions page. Create a new Issue Tracker Partition, set the Survey HTML Filename field of Categories to Simplifying_Survey_Form\Issue_PurchasingHelpdesk_survey.htm, and Survey HTML Email Filename field to Simplifying_Surveys_Email\Standard_SurveyEmail_Template.htm. Check the Send Surveys checkbox of Categories. Click the Save and Exit button.
 
-![Partitions]()
+![Partitions](https://github.com/jingyanhua/user-s-manual/blob/master/partitions.png)
 
 Step 2. Back to the Metridea Issue Tracker page. Click New button in My Issues tab. For Partition, select the Issue Tracker Partition which was created in step 1.  Click the Save and Exit button.
 
-![issue]()
+![issue](https://github.com/jingyanhua/user-s-manual/blob/master/issue.png)
 
 Step 3. Select the All Issues tab, click the issue which was created in step 2. For status, change to Closed. Click the Save and Exit button.
 
-![close issue]()
+![close issue](https://github.com/jingyanhua/user-s-manual/blob/master/close%20issue.png)
 
 Step 4. Select the Closed Issues tab, verify the data in Survey column is Sent, it means the survey email is sent.
 
-![sent]()
+![sent](https://github.com/jingyanhua/user-s-manual/blob/master/sent.png)
 
 ### 1.2 java code of Optimize Helpdesk Survey
 
@@ -55,7 +55,7 @@ Step 1. Login to Metridea, click left top corner of home page to open Metridea S
 
 Step 2. Click Run Now of MCKSendIPassSurvey task. If there are some data match with the query of MCKSendIPassSurvey, Optimize iPass Surveys will be sent.
 
-![ipass job]()
+![ipass job](https://github.com/jingyanhua/user-s-manual/blob/master/ipass%20job.png)
 
 MCKSendIPassSurveyQuery: SELECT USER_ID AS TARGET, SESSION_ID AS REFNUMBER, START_TIME AS START_TIME,SESSION_LENGTH AS SESSION_LENGTH, SSID AS SSID from MCK_IPASS WHERE LAST_RUN IS NULL and CONNECT_REASON='user' order by START_TIME desc
 
@@ -75,7 +75,7 @@ Step 2. Click Run Now of MCKSendLyftSurvey task.
 
 Step 3. Repeat Step 2 more 4 times.If there are some data match with the query of MCKSendLyftSurvey, Optimize Lyft Surveys will be sent.
 
-![Lyft job]()
+![Lyft job](https://github.com/jingyanhua/user-s-manual/blob/master/Lyft%20job.png)
 
 MCKSendLyftSurveyQuery: Select EMPLOYEE_ID, EMAIL, SHORT_REFERENCE as REFERENCE_KEY, DROPOFF_ADDRESS, REQUEST_DATE_LOCAL, REQUEST_TIME_LOCAL from MCK_RECON_GROUND_PROCESS where TRANSACTION_TYPE='Trip' and Service like '%lyft%' AND REQUEST_DATE > '@lastRun'
 
@@ -95,7 +95,7 @@ Step 1. Login to Metridea, click left top corner of home page to open Metridea S
 
 Step 2. Click Run Now of MCKSendPurchasingSurvey task. If there are some data match with the query of MCKSendPurchasingSurvey, Optimize Purchasing Surveys will be sent.
 
-![purchasing job]()
+![purchasing job](https://github.com/jingyanhua/user-s-manual/blob/master/purchasing%20job.png)
 
 MCKSendPurchasingSurveyQuery: select REQUESTED_BY_EMAIL as TARGET,'Test Items' as PURCHASE, SRC_CREATED_BY_LOGIN as FMNO,'COUPA' as VIA, 'Test Line Desc' as LINE_DESC, SRC_REQUISITION_ID as REQUISITION_ID, FDW_REQUISITION_ID,SUBMITTED_DATE from XXMCK_PROCURE.PCM_REQUISITIONS_D_V@MCK_PROCURE R where R.STATUS='received' AND R.UPDATE_DATE > '@lastRun'
 
@@ -115,7 +115,7 @@ Step 2. Click Run Now of MCKSendUberSurvey task.
 
 Step 3. Repeat Step 2 more 4 times.If there are some data match with the query of MCKSendUberSurvey, Optimize Uber Surveys will be sent.
 
-![Uber job]()
+![Uber job](https://github.com/jingyanhua/user-s-manual/blob/master/Uber%20job.png)
 
 MCKSendUberSurveyQuery: Select EMPLOYEE_ID, EMAIL, SHORT_REFERENCE as REFERENCE_KEY, DROPOFF_ADDRESS, REQUEST_DATE_LOCAL, REQUEST_TIME_LOCAL from MCK_RECON_GROUND_PROCESS where TRANSACTION_TYPE='Trip' and Service like '%uber%' AND REQUEST_DATE > '@lastRun'
 
@@ -133,7 +133,7 @@ Step 1. Login to Metridea, click left top corner of home page to open Metridea S
 
 Step 2. Click Run Now of GlobalTravelerSurvey1 task. If there are some data match with the query of GlobalTravelerSurvey1, Global Travel Services Surveys will be sent.
 
-![Global Travel job]()
+![Global Travel job](https://github.com/jingyanhua/user-s-manual/blob/master/GlobalTraveler%20job.png)
 
 GlobalTravelerSurvey1SurveyQuery: select MCKBTA_PRET_TRAVFMNO,MCKBTA_PRET_LASTNAME,MCKBTA_PRET_FIRSTNAME,NULL,0,'N','N',MCKBTA_PRET_DDATE,MCKBTA_PRET_ROUTE,'',pticket,'','',bookedtype from
 (select  MCKBTA_PRET_TRAVFMNO,MCKBTA_PRET_LASTNAME,MCKBTA_PRET_FIRSTNAME,MCKBTA_PRET_DDATE,MCKBTA_PRET_ROUTE,MCKBTA_PRET_PNR||'|'|| MCKBTA_PRET_TICKETNUM AS PTICKET,
