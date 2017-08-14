@@ -73,7 +73,7 @@ Step 1. Login to Metridea, click left top corner of home page to open Metridea S
 
 Step 2. Click Run Now of MCKSendLyftSurvey task. 
 
-Step 3. Repeat Step 2 4 times.If there are some data match with the query of MCKSendLyftSurvey, Optimize Lyft Surveys will be sent.
+Step 3. Repeat Step 2 more 4 times.If there are some data match with the query of MCKSendLyftSurvey, Optimize Lyft Surveys will be sent.
 
 ![Lyft job]()
 
@@ -86,15 +86,75 @@ com.proformics.web.tasks.client.mck.MCKSendLyftSurvey.java
 
 ## 4. Optimize Purchasing Survey
 ### 4.1 Operation Process of Optimize Purchasing Survey
+Execute the Scheduled Tasks MCKSendPurchasingSurvey, if there are some data match with the query of MCKSendPurchasingSurvey, Optimize purchasing Surveys will be sent to 
+XXMCK_PROCURE.PCM_REQUISITIONS_D_V@MCK_PROCURE.REQUESTED_BY_EMAIL. The refnumber of survey is XXMCK_PROCURE.PCM_REQUISITIONS_D_V@MCK_PROCURE.SRC_REQUISITION_ID and surveyid of survey is 'GPS002'.
+
+Following are the steps to trigger Optimize Purchasing Survey:
+
+Step 1. Login to Metridea, click left top corner of home page to open Metridea System Administrator Menu. Click the View & Run Scheduled Tasks hyperlink. 
+
+Step 2. Click Run Now of MCKSendPurchasingSurvey task. If there are some data match with the query of MCKSendPurchasingSurvey, Optimize Purchasing Surveys will be sent.
+
+![purchasing job]()
+
+MCKSendPurchasingSurveyQuery: select REQUESTED_BY_EMAIL as TARGET,'Test Items' as PURCHASE, SRC_CREATED_BY_LOGIN as FMNO,'COUPA' as VIA, 'Test Line Desc' as LINE_DESC, SRC_REQUISITION_ID as REQUISITION_ID, FDW_REQUISITION_ID,SUBMITTED_DATE from XXMCK_PROCURE.PCM_REQUISITIONS_D_V@MCK_PROCURE R where R.STATUS='received' AND R.UPDATE_DATE > '@lastRun'
+
 ### 4.2 java code of Optimize Purchasing Survey
+
+com.proformics.web.tasks.client.mck.MCKSendPurchasingSurvey.java
+
 ## 5. Optimize Uber Survey
 ### 5.1 Operation Process of Optimize Uber Survey
+Execute the Scheduled Tasks MCKSendUberSurvey 5 times, if there are some data match with the query of MCKSendUberSurvey, Optimize Uber Surveys will be sent to MCK_RECON_GROUND_PROCESS.EMAIL. The refnumber of survey is MCK_RECON_GROUND_PROCESS.REFERENCE_KEY and surveyid of survey is 'UBER001'.
+
+Following are the steps to trigger Optimize Uber Survey:
+
+Step 1. Login to Metridea, click left top corner of home page to open Metridea System Administrator Menu. Click the View & Run Scheduled Tasks hyperlink. 
+
+Step 2. Click Run Now of MCKSendUberSurvey task. 
+
+Step 3. Repeat Step 2 more 4 times.If there are some data match with the query of MCKSendUberSurvey, Optimize Uber Surveys will be sent.
+
+![Uber job]()
+
+MCKSendUberSurveyQuery: Select EMPLOYEE_ID, EMAIL, SHORT_REFERENCE as REFERENCE_KEY, DROPOFF_ADDRESS, REQUEST_DATE_LOCAL, REQUEST_TIME_LOCAL from MCK_RECON_GROUND_PROCESS where TRANSACTION_TYPE='Trip' and Service like '%uber%' AND REQUEST_DATE > '@lastRun'
+
 ### 5.2 java code of Optimize Uber Survey
+
+com.proformics.web.tasks.client.mck.MCKSendUberSurvey.java
+
 ## 6. Global Travel Services
 ### 6.1 Operation Process of Global Travel Services
+Execute the Scheduled Tasks GlobalTravelerSurvey1, if there are some data match with the query of GlobalTravelerSurvey1, Global Travel Services Surveys will be sent to 
+. The refnumber of survey is 
+ and surveyid of survey is .
+
+Following are the steps to trigger Global Travel Services Survey:
+
+Step 1. Login to Metridea, click left top corner of home page to open Metridea System Administrator Menu. Click the View & Run Scheduled Tasks hyperlink. 
+
+Step 2. Click Run Now of GlobalTravelerSurvey1 task. If there are some data match with the query of GlobalTravelerSurvey1, Global Travel Services Surveys will be sent.
+
+![Global Travel job]()
+
+GlobalTravelerSurvey1SurveyQuery: select MCKBTA_PRET_TRAVFMNO,MCKBTA_PRET_LASTNAME,MCKBTA_PRET_FIRSTNAME,NULL,0,'N','N',MCKBTA_PRET_DDATE,MCKBTA_PRET_ROUTE,'',pticket,'','',bookedtype from
+(select  MCKBTA_PRET_TRAVFMNO,MCKBTA_PRET_LASTNAME,MCKBTA_PRET_FIRSTNAME,MCKBTA_PRET_DDATE,MCKBTA_PRET_ROUTE,MCKBTA_PRET_PNR||'|'|| MCKBTA_PRET_TICKETNUM AS PTICKET,
+ROW_NUMBER() OVER (PARTITION BY MCKBTA_PRET_TRAVFMNO ORDER BY MCKBTA_PRET_TRAVFMNO) RN, CASE WHEN TO_CHAR(MCKBTA_PRET_BOOKDATE,'HH24:MI:SS') NOT BETWEEN WM.START_TIME AND WM.END_TIME THEN 'ETS' ELSE (CASE INTERACTIVE WHEN 'True' then 'Online' when 'False' then 'OFFline' else 'NOTYPE' END) END AS bookedtype from MCKBTA_PRET_all
+left join MCK_MARKET_WORKTIME_MAP WM ON MCKBTA_PRET_ALL.MCKBTA_PRET_CUST = WM.CUST_ID AND to_char(MCKBTA_PRET_ALL.mckbta_pret_bookdate,'D') = wm.week
+ where regexp_like(MCKBTA_PRET_TRAVFMNO,'[0-9][0-9][0-9][0-9][0-9][0-9]') AND NOT MCKBTA_PRET_TRAVFMNO IN 
+ ( SELECT MCK_BTA_TRAVFMNO FROM MCK_BTA_SURVEY_QUEUE WHERE MONTHS_BETWEEN(sysdate,MCK_BTA_SENT_DATE) <= 2 OR MCK_BTA_SENT_DATE IS NULL) 
+ AND NOT mckbta_PRET_TRAVFMNO IS NULL AND NOT mckbta_PRET_DDATE IS NULL AND TRIM(mckbta_PRET_LOADDATE)= TRIM(SYSDATE - 1) AND NOT UNIQUEID IN 
+ (  SELECT UNIQUEID FROM mckbta_PRET_ALL PA LEFT JOIN mck_bta_flight BF on PA.MCKBTA_PRET_PNR = BF.PNR_LOCATOR
+ AND PA.mckbta_PRET_TICKETNUM = BF.TICKETNUM WHERE BF.PCC_BOOKING = 'H25L'))
+ WHERE RN = 1 AND ROWNUM <=(SELECT ROUND(COUNT(*)/10) 
+ FROM mckbta_PRET_ALL WHERE TRIM(mckbta_PRET_LOADDATE) = TRIM(SYSDATE - 1)
+  AND NOT UNIQUEID IN (
+  SELECT UNIQUEID FROM mckbta_PRET_ALL PA LEFT JOIN 
+  mck_bta_flight bf on PA.mckbta_PRET_pnr=bf.PNR_LOCATOR and PA.mckbta_PRET_TICKETNUM=bf.ticketnum where bf.PCC_BOOKING = 'H25L'))
+
 ### 6.2 java code of Global Travel Services
 
-
+com.proformics.web.tasks.client.mck.MCKSendGlobalTravelSurvey.java
 
 
  
