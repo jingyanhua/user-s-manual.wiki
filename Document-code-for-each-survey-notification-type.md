@@ -1,9 +1,9 @@
 ## Table of Contents
-### [1. Optimize Helpdesk Survey ]() 
-#### [1.1 Operation Process of Optimize Helpdesk Survey]()
-#### [1.2 java code of Optimize Helpdesk Survey]()
-### [2. Optimize iPass Survey]()
-#### [2.1 Operation Process of Optimize iPass Survey]()
+### [1. Optimize Helpdesk Survey ](https://github.com/jingyanhua/user-s-manual/wiki/Document-code-for-each-survey-notification-type#1optimize-helpdesk-survey) 
+#### [1.1 Operation Process of Optimize Helpdesk Survey](https://github.com/jingyanhua/user-s-manual/wiki/Document-code-for-each-survey-notification-type#11-operation-process-of-optimize-helpdesk-survey-1)
+#### [1.2 java code of Optimize Helpdesk Survey](https://github.com/jingyanhua/user-s-manual/wiki/Document-code-for-each-survey-notification-type#12-java-code-of-optimize-helpdesk-survey-1)
+### [2. Optimize iPass Survey](https://github.com/jingyanhua/user-s-manual/wiki/Document-code-for-each-survey-notification-type#2-optimize-ipass-survey-1)
+#### [2.1 Operation Process of Optimize iPass Survey](https://github.com/jingyanhua/user-s-manual/wiki/Document-code-for-each-survey-notification-type#21-operation-process-of-optimize-ipass-survey-1)
 #### [2.2 java code of Optimize iPass Survey]()
 ### [3. Optimize Lyft Survey]()
 #### [3.1 Operation Process of Optimize Lyft Survey]()
@@ -55,6 +55,7 @@ Step 1. Login to Metridea, click left top corner of home page to open Metridea S
 
 Step 2. Click Run Now of MCKSendIPassSurvey task. If there are some data match with the query of MCKSendIPassSurvey, Optimize iPass Survey will be sent.
 
+### 2.2 java code of Optimize iPass Survey
 
 ## 3. Optimize Lyft Survey
 ### 3.1 Operation Process of Optimize Lyft Survey
