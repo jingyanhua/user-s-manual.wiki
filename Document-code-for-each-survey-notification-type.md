@@ -18,7 +18,12 @@
 #### [6.1 Operation Process]()
 #### [6.2 java code]()
 
+
 ## 1.Optimize Helpdesk Survey
+### 1.1 Operation Process
+Step 1. Login to Metridea, select Issue Tracker option in dropdown list to open Metridea Issue Tracker page. Then click the Tracker Partitions hyperlink. Click New button to open the Issue Tracker Partitions page. Create a new Issue Tracker Partition, set the Survey HTML Filename field of Categories to Simplifying_Survey_Form\Issue_PurchasingHelpdesk_survey.htm, and Survey HTML Email Filename field to Simplifying_Surveys_Email\Standard_SurveyEmail_Template.htm. Check the Send Surveys checkbox of Categories.
+ 
+
 
 
 
