@@ -47,19 +47,43 @@ com.proformics.web.action.IssueTrackerCommitAction.java
 
 ## 2. Optimize iPass Survey
 ### 2.1 Operation Process of Optimize iPass Survey
-Execute the Scheduled Tasks MCKSendIPassSurvey, if there are some data match with the query of MCKSendIPassSurvey, Optimize iPass Survey will be sent. 
+Execute the Scheduled Tasks MCKSendIPassSurvey, if there are some data match with the query of MCKSendIPassSurvey, Optimize iPass Surveys will be sent to MCK_IPASS.USER_ID. The refnumber of survey is MCK_IPASS.SESSION_ID and surveyid of survey is 'IPASS001'.
 
 Following are the steps to trigger Optimize iPass Survey:
 
 Step 1. Login to Metridea, click left top corner of home page to open Metridea System Administrator Menu. Click the View & Run Scheduled Tasks hyperlink. 
 
-Step 2. Click Run Now of MCKSendIPassSurvey task. If there are some data match with the query of MCKSendIPassSurvey, Optimize iPass Survey will be sent.
+Step 2. Click Run Now of MCKSendIPassSurvey task. If there are some data match with the query of MCKSendIPassSurvey, Optimize iPass Surveys will be sent.
+
+![ipass job]()
+
+MCKSendIPassSurveyQuery: SELECT USER_ID AS TARGET, SESSION_ID AS REFNUMBER, START_TIME AS START_TIME,SESSION_LENGTH AS SESSION_LENGTH, SSID AS SSID from MCK_IPASS WHERE LAST_RUN IS NULL and CONNECT_REASON='user' order by START_TIME desc
 
 ### 2.2 java code of Optimize iPass Survey
 
+com.proformics.web.tasks.client.mck.MCKSendIPassSurvey.java
+
 ## 3. Optimize Lyft Survey
 ### 3.1 Operation Process of Optimize Lyft Survey
+Execute the Scheduled Tasks MCKSendLyftSurvey 5 times, if there are some data match with the query of MCKSendLyftSurvey, Optimize Lyft Surveys will be sent to MCK_RECON_GROUND_PROCESS.EMAIL. The refnumber of survey is MCK_RECON_GROUND_PROCESS.REFERENCE_KEY and surveyid of survey is 'LYFT001'.
+
+Following are the steps to trigger Optimize Lyft Survey:
+
+Step 1. Login to Metridea, click left top corner of home page to open Metridea System Administrator Menu. Click the View & Run Scheduled Tasks hyperlink. 
+
+Step 2. Click Run Now of MCKSendLyftSurvey task. 
+
+Step 3. Repeat Step 2 4 times.If there are some data match with the query of MCKSendLyftSurvey, Optimize Lyft Surveys will be sent.
+
+![Lyft job]()
+
+MCKSendLyftSurveyQuery: Select EMPLOYEE_ID, EMAIL, SHORT_REFERENCE as REFERENCE_KEY, DROPOFF_ADDRESS, REQUEST_DATE_LOCAL, REQUEST_TIME_LOCAL from MCK_RECON_GROUND_PROCESS where TRANSACTION_TYPE='Trip' and Service like '%lyft%' AND REQUEST_DATE > '@lastRun'
+
+
 ### 3.2 java code of Optimize Lyft Survey
+
+com.proformics.web.tasks.client.mck.MCKSendLyftSurvey.java
+
 ## 4. Optimize Purchasing Survey
 ### 4.1 Operation Process of Optimize Purchasing Survey
 ### 4.2 java code of Optimize Purchasing Survey
