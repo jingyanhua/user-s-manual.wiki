@@ -1,7 +1,7 @@
 ## Table of Contents
 ### [1. Optimize Helpdesk Survey ]() 
-#### [1.1 Operation Process]()
-#### [1.2 java code]()
+#### [1.1 Operation Process of Optimize Helpdesk Survey]()
+#### [1.2 java code of Optimize Helpdesk Survey]()
 ### [2. Optimize iPass Survey]()
 #### [2.1 Operation Process]()
 #### [2.2 java code]()
@@ -20,7 +20,7 @@
 
 
 ## 1.Optimize Helpdesk Survey
-### 1.1 Operation Process
+### 1.1 Operation Process of Optimize Helpdesk Survey
 When close an issue which related categories was configed as Sent survey in Issue Tracker Partition, Optimize Helpdesk Survey will be sent.
 Following are the steps to trigger Optimize Helpdesk Survey.
 
@@ -40,7 +40,8 @@ Step 4. Select the Closed Issues tab, verify the data in Survey column is Sent, 
 
 ![sent]()
 
-### 1.2 java code
+### 1.2 java code of Optimize Helpdesk Survey
+
 com.proformics.web.action.IssueTrackerCommitAction.java
 
 
