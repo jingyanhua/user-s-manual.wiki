@@ -6,17 +6,17 @@
 #### [2.1 Operation Process of Optimize iPass Survey]()
 #### [2.2 java code of Optimize iPass Survey]()
 ### [3. Optimize Lyft Survey]()
-#### [3.1 Operation Process]()
-#### [3.2 java code]()
+#### [3.1 Operation Process of Optimize Lyft Survey]()
+#### [3.2 java code of Optimize Lyft Survey]()
 ### [4. Optimize Purchasing Survey]()
-#### [4.1 Operation Process]()
-#### [4.2 java code]()
+#### [4.1 Operation Process of Optimize Purchasing Survey]()]()
+#### [4.2 java code of Optimize Purchasing Survey]()]()
 ### [5. Optimize Uber Survey]()
-#### [5.1 Operation Process]()
-#### [5.2 java code]()
+#### [5.1 Operation Process of Optimize Uber Survey]()
+#### [5.2 java code of Optimize Uber Survey]()
 ### [6. Global Travel Services]()
-#### [6.1 Operation Process]()
-#### [6.2 java code]()
+#### [6.1 Operation Process of Global Travel Services]()
+#### [6.2 java code of Global Travel Services]()
 
 
 ## 1.Optimize Helpdesk Survey
@@ -56,6 +56,18 @@ Step 1. Login to Metridea, click left top corner of home page to open Metridea S
 Step 2. Click Run Now of MCKSendIPassSurvey task. If there are some data match with the query of MCKSendIPassSurvey, Optimize iPass Survey will be sent.
 
 
+## 3. Optimize Lyft Survey
+### 3.1 Operation Process of Optimize Lyft Survey
+### 3.2 java code of Optimize Lyft Survey
+## 4. Optimize Purchasing Survey
+### 4.1 Operation Process of Optimize Purchasing Survey
+### 4.2 java code of Optimize Purchasing Survey
+## 5. Optimize Uber Survey
+### 5.1 Operation Process of Optimize Uber Survey
+### 5.2 java code of Optimize Uber Survey
+## 6. Global Travel Services
+### 6.1 Operation Process of Global Travel Services
+### 6.2 java code of Global Travel Services
 
 
 
