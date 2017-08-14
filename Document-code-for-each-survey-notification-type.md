@@ -65,7 +65,7 @@ com.proformics.web.tasks.client.mck.MCKSendIPassSurvey.java
 
 ## 3. Optimize Lyft Survey
 ### 3.1 Operation Process of Optimize Lyft Survey
-Execute the Scheduled Tasks MCKSendLyftSurvey 5 times, if there are some data match with the query of MCKSendLyftSurvey, Optimize Lyft Surveys will be sent to MCK_RECON_GROUND_PROCESS.EMAIL. The refnumber of survey is MCK_RECON_GROUND_PROCESS.REFERENCE_KEY and surveyid of survey is 'LYFT001'.
+Execute the Scheduled Tasks MCKSendLyftSurvey, if there are some data match with the query of MCKSendLyftSurvey, Optimize Lyft Surveys will be sent to MCK_RECON_GROUND_PROCESS.EMAIL. The refnumber of survey is MCK_RECON_GROUND_PROCESS.REFERENCE_KEY and surveyid of survey is 'LYFT001'.It should be noted that after the first survey for a recipient is sent, every 5 data for the same recipient only trigger one survey. For example, recipient A had not received any Lyft survey, and there is only one data match the query for A, after the first time to execute MCKSendLyftSurvey, survey email will be triggered. If recipient A had received Lyft survey,  and there is only one data match the query for A, then need execute MCKSendLyftSurvey 5 times. Another important point is the Lyft survey only be triggered one time for same recipient in 7 days.
 
 Following are the steps to trigger Optimize Lyft Survey:
 
@@ -105,7 +105,7 @@ com.proformics.web.tasks.client.mck.MCKSendPurchasingSurvey.java
 
 ## 5. Optimize Uber Survey
 ### 5.1 Operation Process of Optimize Uber Survey
-Execute the Scheduled Tasks MCKSendUberSurvey 5 times, if there are some data match with the query of MCKSendUberSurvey, Optimize Uber Surveys will be sent to MCK_RECON_GROUND_PROCESS.EMAIL. The refnumber of survey is MCK_RECON_GROUND_PROCESS.REFERENCE_KEY and surveyid of survey is 'UBER001'.
+Execute the Scheduled Tasks MCKSendUberSurvey, if there are some data match with the query of MCKSendUberSurvey, Optimize Uber Surveys will be sent to MCK_RECON_GROUND_PROCESS.EMAIL. The refnumber of survey is MCK_RECON_GROUND_PROCESS.REFERENCE_KEY and surveyid of survey is 'UBER001'. It should be noted that after the first survey for a recipient is sent, every 5 data for the same recipient only trigger one survey. For example, recipient A had not received any Uber survey, and there is only one data match the query for A, after the first time to execute MCKSendUberSurvey, survey email will be triggered. If recipient A had received Uber survey,  and there is only one data match the query for A, then need execute MCKSendUberSurvey 5 times.
 
 Following are the steps to trigger Optimize Uber Survey:
 
