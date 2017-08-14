@@ -3,8 +3,8 @@
 #### [1.1 Operation Process of Optimize Helpdesk Survey]()
 #### [1.2 java code of Optimize Helpdesk Survey]()
 ### [2. Optimize iPass Survey]()
-#### [2.1 Operation Process]()
-#### [2.2 java code]()
+#### [2.1 Operation Process of Optimize iPass Survey]()
+#### [2.2 java code of Optimize iPass Survey]()
 ### [3. Optimize Lyft Survey]()
 #### [3.1 Operation Process]()
 #### [3.2 java code]()
@@ -21,9 +21,9 @@
 
 ## 1.Optimize Helpdesk Survey
 ### 1.1 Operation Process of Optimize Helpdesk Survey
-When close an issue which related categories was configed as Sent survey in Issue Tracker Partition, Optimize Helpdesk Survey will be sent.
+When close an issue within categories flagged as Sent survey in Issue Tracker Partition, Optimize Helpdesk Survey will be sent to the Created By of issue(MCK_ISSUETRACKER.MCK_IT_CREATEDBY). The refnumber of survey is ISSUETRACKER.MCK_IT_ID and surveyid of survey is 'ISSUETRACKER2'.
 
-Following are the steps to trigger Optimize Helpdesk Survey.
+Following are the steps to trigger Optimize Helpdesk Survey:
 
 Step 1. Login to Metridea, select Issue Tracker option in dropdown list to open Metridea Issue Tracker page. Then click the Tracker Partitions hyperlink. Click New button to open the Issue Tracker Partitions page. Create a new Issue Tracker Partition, set the Survey HTML Filename field of Categories to Simplifying_Survey_Form\Issue_PurchasingHelpdesk_survey.htm, and Survey HTML Email Filename field to Simplifying_Surveys_Email\Standard_SurveyEmail_Template.htm. Check the Send Surveys checkbox of Categories. Click the Save and Exit button.
 
@@ -44,6 +44,18 @@ Step 4. Select the Closed Issues tab, verify the data in Survey column is Sent, 
 ### 1.2 java code of Optimize Helpdesk Survey
 
 com.proformics.web.action.IssueTrackerCommitAction.java
+
+## 2. Optimize iPass Survey
+### 2.1 Operation Process of Optimize iPass Survey
+Execute the Scheduled Tasks MCKSendIPassSurvey, if there are some data match with the query of MCKSendIPassSurvey, Optimize iPass Survey will be sent. 
+
+Following are the steps to trigger Optimize iPass Survey:
+
+Step 1. Login to Metridea, click left top corner of home page to open Metridea System Administrator Menu. Click the View & Run Scheduled Tasks hyperlink. 
+
+Step 2. Click Run Now of MCKSendIPassSurvey task. If there are some data match with the query of MCKSendIPassSurvey, Optimize iPass Survey will be sent.
+
+
 
 
 
