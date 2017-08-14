@@ -125,9 +125,7 @@ com.proformics.web.tasks.client.mck.MCKSendUberSurvey.java
 
 ## 6. Global Travel Services
 ### 6.1 Operation Process of Global Travel Services
-Execute the Scheduled Tasks GlobalTravelerSurvey1, if there are some data match with the query of GlobalTravelerSurvey1, Global Travel Services Surveys will be sent to 
-. The refnumber of survey is 
- and surveyid of survey is .
+Global Travel Services have 4 different type: Online, Offline, ETS and global event desk.Execute the Scheduled Tasks GlobalTravelerSurvey1, if there are some data match with the query of GlobalTravelerSurvey1, Global Travel Services Surveys will be sent to MCKBTA_PRET_ALL.MCKBTA_PRET_TRAVFMNO@mckinsey.com. The refnumber of survey is MCKBTA_PRET_ALL. MCKBTA_PRET_PNR+“|”+MCKBTA_PRET_ALL.MCKBTA_PRET_TICKETNUM and surveyid of survey is 'GTS003_Online' or 'GTS003_Offline' or 'GTS003_ETS' or 'GTS003_GED'. It should be noted that only 25% of the global event desk is randomly selected to sent survey email and only 10% of Online, Offline, ETS is randomly selected to sent survey email. For example, there are 100 records of Online, Offline, ETS in total, 10 records of them are randomly selected to sent survey email.
 
 Following are the steps to trigger Global Travel Services Survey:
 
