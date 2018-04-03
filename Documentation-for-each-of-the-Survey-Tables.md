@@ -8,8 +8,6 @@
 #### [1.1 MCK_BTA_SURVEY_QUEUE]()
 #### [1.2 MCK_GPS_SURVEY_RESULTS]()
 #### [1.3 MCK_SURVEY_LYFT_QUE]()
-##### [1.3.1 Fields in MCK_SURVEY_LYFT_QUE]()
-##### [1.3.2 Purpose and example]()
 #### [1.4 MCK_SURVEY_MYDRIVER_QUE]()
 #### [1.5 MCK_SURVEY_PCAT_CATEGORY]()
 #### [1.6 MCK_UBER_QUE]()
@@ -28,11 +26,11 @@
 #### [2.4 TRAVEL_RESULT_VW]()
 #### [2.5 TRAVWL_SURVEY_VW]()
 
-## [1. Tables]
-### [1.1 MCK_BTA_SURVEY_QUEUE]
-### [1.2 MCK_GPS_SURVEY_RESULTS]
-### [1.3 MCK_SURVEY_LYFT_QUE]
-#### [1.3.1 Fields in MCK_SURVEY_LYFT_QUE]
+## 1. Tables
+### 1.1 MCK_BTA_SURVEY_QUEUE
+### 1.2 MCK_GPS_SURVEY_RESULTS
+### 1.3 MCK_SURVEY_LYFT_QUE
+#### 1.3.1 Fields in MCK_SURVEY_LYFT_QUE
 
 **EMAIL** - The recipient's email of LYFT survey
 
@@ -42,7 +40,7 @@
 
 **LAST_SEND_DATE** - Mark the send date of last triggered survey
 
-#### [1.3.2 Purpose and example]
+#### 1.3.2 Purpose and example
 ### [1.4 MCK_SURVEY_MYDRIVER_QUE]
 ### [1.5 MCK_SURVEY_PCAT_CATEGORY]
 ### [1.6 MCK_UBER_QUE]
