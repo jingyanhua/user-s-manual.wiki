@@ -10,8 +10,11 @@
 ##### [1.3.1 Fields in MCK_SURVEY_LYFT_QUE]()
 
 EMAIL - The recipient's email of LYFT survey
+
 RIDE_TIMES - The number of the data with same recipient is processed, only one survey triggered every 5 data, besides the first time processed data of one recipient. Value of RIDE_TIME is 1-5.
+
 IS_FIRST_TIME - Mark the data whether recipient's first processed data or not
+
 LAST_SEND_DATE - Mark the send date of last triggered survey
 
 ##### [1.3.2 Purpose and example]()
