@@ -34,13 +34,20 @@
 
 **EMAIL** - The recipient's email of LYFT survey.
 
-**RIDE_TIMES** - The number of the data with same recipient is processed, only one survey triggered every 5 data, besides the first time processed data of one recipient.
+**RIDE_TIMES** - The number of data with same recipient is processed since last sent date.
 
-**IS_FIRST_TIME** - Mark the data whether recipient's first processed data or not.
+**IS_FIRST_TIME** - Mark whether recipient's first processed data or not.
 
-**LAST_SEND_DATE** - Mark the send date of last triggered survey, only one LYFT survey for each recipient in a week.
+**LAST_SEND_DATE** - Mark the last send date of LYFT survey for the recipient.
 
 #### 1.3.2 Purpose and example
+
+MCK_SURVEY_LYFT_QUE table is used to determine whether a LYFT survey should sent to the recipient when data is processed by Send LYFT Surveys task, for only one LYFT sent to a recipient in a week and only one survey triggered every 5 data, besides the first time processed data of one recipient.
+
+Example:
+
+
+
 ### 1.4 MCK_SURVEY_MYDRIVER_QUE
 ### 1.5 MCK_SURVEY_PCAT_CATEGORY
 ### 1.6 MCK_UBER_QUE
