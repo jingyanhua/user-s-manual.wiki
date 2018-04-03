@@ -1,0 +1,25 @@
+## Revision Sheet
+| Release No.   | Date       | Description                            |
+| :------------ | :--------- | :-------------------------------       |
+| Rev 1.0       | 2018-04-03 | Initial version                        |
+
+### [1. Tables]() 
+#### [1.1 MCK_BTA_SURVEY_QUEUE]()
+#### [1.2 MCK_GPS_SURVEY_RESULTS]
+#### [1.3 MCK_SURVEY_LYFT_QUE]
+#### [1.4 MCK_SURVEY_MYDRIVER_QUE]
+#### [1.5 MCK_SURVEY_PCAT_CATEGORY]
+#### [1.6 MCK_SURVEY_PURCHADING_QUE]
+#### [1.7 MCK_SURVEY_QUE]
+#### [1.8 MCK_SURVEY_QUEUE]
+#### [1.9 MCK_SURVEY_RESULTS]
+#### [1.10 MCK_SURVEY_RESULTS_KEY]
+#### [1.11 QT_SP_SURVEY_FIELDS]
+#### [1.12 QT_SP_SURVEY_RESULTS]
+#### [1.13 TEST_SURVEY_QUEUE]
+### [2. Views]() 
+#### [2.1 PURCHASING_SURVEY_RESULT_VW]
+#### [2.2 SURVEY_CATEGORY_VW]
+#### [2.3 SURVEY_RESULT_VW]
+#### [2.4 TRAVEL_RESULT_VW]
+#### [2.5 TRAVWL_SURVEY_VW]
