@@ -43,7 +43,7 @@
 #### 1.3.2 Purpose and example
 
 **Purpose:**
-MCK_SURVEY_LYFT_QUE table is used to determine whether a LYFT survey should sent to the recipient when data is processed by Send LYFT Surveys task, for only one LYFT sent to a recipient in a week and only one survey triggered every 5 data, besides the first time processed data of one recipient.
+MCK_SURVEY_LYFT_QUE table is used to determine whether a LYFT survey should sent to the recipient when data is processed by Send LYFT Surveys task, for only one LYFT survey send to a recipient in a week and only one survey triggered every 5 data, besides the first time processed data of one recipient.
 
 **Example:**
 
